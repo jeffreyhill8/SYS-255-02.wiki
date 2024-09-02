@@ -13,7 +13,7 @@ To modify VM settings on Vsphere click on Actions and then Edit Settings, this a
 
 ## Importing Terms Needed for Later 
 **What makes a upstream gateway different then a normal default gateway?**
+What makes an upstream gateway an upstream gateway is the fact that it is marked favorable during the selection of default gateways. During selection of a default gateways the algorithm will always sort upstream gateways higher and will use it next. 
 
 ## External Sites used 
 [OPNsense] (https://docs.opnsense.org/manual/gateways.html)
-What makes an upstream gateway an upstream gateway is the fact that it is marked favorable during the selection of default gateways. During selection of a default gateways the algorithm will always sort upstream gateways higher and will use it next. 
