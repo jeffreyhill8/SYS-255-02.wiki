@@ -12,7 +12,5 @@ Lab 01 has us configuring a PfSense firewall as well as set up our wks01 Windows
 To modify VM settings on Vsphere click on Actions and then Edit Settings, this allows you to wire your network adapters to your liking and make sure everything is configured correctly.
 
 ## Importing Terms Needed for Later 
-
-To modify VM settings on Vsphere click on Actions and then Edit Settings 
-
-
+**What makes a upstream gateway different then a normal default gateway?**
+What makes an upstream gateway an upstream gateway is the fact that it is marked favorable during the selection of default gateways. During selection of a default gateways the algorithm will always sort upstream gateways higher and will use it next. 
