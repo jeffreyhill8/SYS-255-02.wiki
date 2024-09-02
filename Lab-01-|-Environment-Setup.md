@@ -16,4 +16,4 @@ To modify VM settings on Vsphere click on Actions and then Edit Settings, this a
 What makes an upstream gateway an upstream gateway is the fact that it is marked favorable during the selection of default gateways. During selection of a default gateways the algorithm will always sort upstream gateways higher and will use it next. 
 
 ## External Sites used 
-[OPNsense] (https://docs.opnsense.org/manual/gateways.html)
+[OPNsense](https://docs.opnsense.org/manual/gateways.html)
