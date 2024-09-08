@@ -8,3 +8,6 @@ Overall I did not have an abundance of issues when relating to this lab. The onl
 ## Important Terms Needed for Later 
 **Difference between local administrator and domain administrator** - Domain admins have power over everything within an AD domain, whereas Local Admins have power over everything within a singular installed OS and **NOT** within AD \
 **Server Manager** 
+
+## External Sites Used 
+[DNS Zones](https://en.wikipedia.org/wiki/DNS_zone)
