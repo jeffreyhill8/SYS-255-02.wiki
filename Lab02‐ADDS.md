@@ -1,5 +1,5 @@
 ## Main Overview 
-
+This lab took a deep dive into the creation of our ad01 machines where we had to get it connected to our firewalls network that we had previously setup. After connected to the network we then had to do a lot of DNS configuration inside of server manager creating a domain, making new accounts and making sure all of our configuration settings and DNS is all set up between systems and accounts. We then added our wks01 to our newly created domain, tested full connectivity and finished up the lab. 
 
 ## Code Used 
 **nslookup** - The Nslookup command is used to find information about a domain name or IP address 
