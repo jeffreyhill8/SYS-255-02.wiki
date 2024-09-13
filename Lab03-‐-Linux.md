@@ -15,9 +15,16 @@ Lab03 - Linux goes into the configuration of you dhcp01 VM which is running Rock
 10. To get everything to show up you might need to type exit and relog into your account 
 
 ### Adding a Privileged User 
-
+1. Type _useradd (name of user)_ 
+2. Make Password for user 
+3. Type _usermod -aG wheel (name of user)_ {This adds greater privileges to the account) 
+4. Type _exit_ and you can now login as your newly added privileged user
 
 ### DNS Configuration 
+1. Go into DNS manager in your ad01 VM 
+2. go into the jeffrey.local section of DNS manager 
+3. Right click and click on new host (A or AAAA) 
+4. Put in the ip address and hostname of your dhcp01 VM 
 
 ## Important Code 
 
@@ -27,13 +34,3 @@ I ran into no real problems when completing this lab, it seemed pretty straightf
 
 ## External Sites Used 
 [Bash History](https://www.infosecinstitute.com/resources/mitre-attck/mitre-attck-vulnerability-spotlight-bash-history/)
-
-
-To add a priveladged user type useradd (name)
-make password 
-usermod -aG wheel jeffrey 
-exit and you can now login in as your newly added priveladged user 
-
-To add dhcp01 as to the A and PTR records for ad01 go into DNS manager in your ad01 vm 
-go into jeffrey.local 
-right click and click on new host (A or AAAA) and then put in the ip address and hostname 
