@@ -1,8 +1,12 @@
 ## Main Overview 
-
+Lab03 - Linux goes into the configuration of you dhcp01 VM which is running RockyOS. Throughout this lab you start with configuring the network address as well as hostname of your Linux system followed by making a privileged user account with the correct permissions. From there you add the DNS configurations so that all of your VMs are able to properly ping each other and the lab later has you remote into your new dhcp01 VM from within your ad01 VM. While inside it talks about many different commands you have in your disposal and goes a bit more deeply into bash.history until you finally get to the completion of the lab. 
 
 ## Further Explanation on Specific Lab Details 
+### Adding Network Configuration 
 
+### Adding a Privileged User 
+
+### DNS Configuration 
 
 ## Important Code 
 
