@@ -1,3 +1,14 @@
+## Main Overview 
+
+## Further Explanation on Specific Lab Details 
+
+## Important Code 
+
+## Troubleshooting / Problems that Occurred During Lab 
+
+## External Sites Used 
+[Bash History](https://www.infosecinstitute.com/resources/mitre-attck/mitre-attck-vulnerability-spotlight-bash-history/)
+
 ifconfig - check if IP address is assigned (if you see an ipv4 address then it is if not then it is not 
 nmtui - edit a connection 
 ens192 is device name 
@@ -22,6 +33,3 @@ exit and you can now login in as your newly added priveladged user
 To add dhcp01 as to the A and PTR records for ad01 go into DNS manager in your ad01 vm 
 go into jeffrey.local 
 right click and click on new host (A or AAAA) and then put in the ip address and hostname 
-
-
-https://www.infosecinstitute.com/resources/mitre-attck/mitre-attck-vulnerability-spotlight-bash-history/
