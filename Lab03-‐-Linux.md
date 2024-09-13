@@ -27,12 +27,14 @@ Lab03 - Linux goes into the configuration of you dhcp01 VM which is running Rock
 4. Put in the ip address and hostname of your dhcp01 VM 
 
 ## Important Code 
-pwd - Show the present working directory 
-cd /home - Navigate up to the /home directory and list the contents 
-ls - List contents of directory 
-ls -l - Long listing files and directories 
-cd ~ - shortcut to go home 
-SSH - 
+**pwd** - Show the present working directory \
+**cd /home** - Navigate up to the /home directory and list the contents \
+**ls** - List contents of directory \
+**ls -l** - Long listing files and directories \
+**cd ~** - shortcut to go home \
+**SSH** - Remote into another system \
+**cat /dev/null > ~/.bash_histoy** - Clears bash.history \
+**Bash_history** - Shows past used commands 
 
 ## Troubleshooting / Problems that Occurred During Lab 
 I ran into no real problems when completing this lab, it seemed pretty straightforward for the most part and no issues occurred while completing.
