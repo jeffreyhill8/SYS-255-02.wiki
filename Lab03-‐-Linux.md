@@ -1,10 +1,14 @@
 ## Main Overview 
 
+
 ## Further Explanation on Specific Lab Details 
+
 
 ## Important Code 
 
+
 ## Troubleshooting / Problems that Occurred During Lab 
+I ran into no real problems when completing this lab, it seemed pretty straightforward for the most part and no issues occurred while completing.
 
 ## External Sites Used 
 [Bash History](https://www.infosecinstitute.com/resources/mitre-attck/mitre-attck-vulnerability-spotlight-bash-history/)
