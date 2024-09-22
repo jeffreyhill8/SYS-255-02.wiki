@@ -11,6 +11,6 @@ The place where this lab showed the most problems to me was the installing DHCP 
 
 
 ## External Sites Used 
-[VI]{https://www.computerhope.com/unix/uvi.htm}
-[DHCP]{https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol}
-[Rocky Linux 8.6]{https://docs.rockylinux.org/guides/8_6_installation/}
+[VI](https://www.computerhope.com/unix/uvi.htm)
+[DHCP](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
+[Rocky Linux 8.6](https://docs.rockylinux.org/guides/8_6_installation/)
