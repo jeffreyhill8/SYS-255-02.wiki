@@ -1,6 +1,3 @@
-
-sudo chmod 640 /marketing/newproducts.txt
-
 # File Permissions 
 
 ## Making Groups, Directories, and Adding Users 
