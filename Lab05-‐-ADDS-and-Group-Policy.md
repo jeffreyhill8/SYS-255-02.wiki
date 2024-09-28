@@ -23,10 +23,10 @@ FW01 Should be nicely configured
 ### For WKS01 Machine
 
 Set hostname and Computer name for PC \
-*Changing Computer Name - * \
+**Changing Computer Name - ** \
 File Explorer/Right Click on this PC/Click Properties/Change Settings/Click Change next to rename computer/Change to wks01-jeffrey 
 
-*Add a new administrator account -* \
+**Add a new administrator account -** \
 Go into lusrmgr.msc \
 Add user wks01-jeffrey-loc (This is a local admin account) \
 Add user to administrators Group 
@@ -39,16 +39,16 @@ Go into a web browser and type in you LAN Address \
 Put in PfSense Credentials and skip through wizard options \
 In System Wizard General Information For hostname put fw1-jeffrey, for domain put jeffrey.local, for primary DNS put 8.8.8.8 and for secondary DNS put 1.1.1.1 \
 In System Wizard Configure WAN Interface Uncheck block private networks from entering via WAN \
-*you should now have internet*
+**you should now have internet**
 
 ### For AD01 Machine 
 Make computer name ad01-jeffrey same way that you did it with wks01 and change the Ip addresses to designated ip address with the default gateway and DNS addresses be the same as your LAN address 
 
 ### For DHCP Machine 
-*Add a Privileged User* \
+**Add a Privileged User** \
 Type _useradd (name of user) -> make password for user -> type usermod -aG wheel (name of user)
 
-*Adding network configuration and hostname* \
+**Adding network configuration and hostname** \
 Type _nmtui_ -> Click on ens192 -> Change IPv4 from automatic to manual -> enter show configuration -> Enter IP address, gateway, DNS, and ad DHCP to domain \
 Click on set system hostname -> enter preferred hostname before quitting our of nmtui 
 
