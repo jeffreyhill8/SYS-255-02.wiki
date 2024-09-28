@@ -7,7 +7,7 @@ Make sure em0 is linked to WAN Mac address and em1 is linked to LAN Mac address
 
 ## Initial Device Configuration
 
-# For FW01 Machine
+### For FW01 Machine
 Go into set interface IP address \
 Select WAN first \
 Put in given IP address, Subnet mask, and upstream Gateway 
@@ -18,7 +18,7 @@ Put in your LAN network address and Subnet address (For LAN you don't need an Up
 
 FW01 Should be nicely configured 
 
-# For WKS01 Machine
+### For WKS01 Machine
 
 Set hostname and Computer name for PC \
 *Changing Computer Name - * \
@@ -39,5 +39,5 @@ In System Wizard General Information For hostname put fw1-jeffrey, for domain pu
 In System Wizard Configure WAN Interface Uncheck block private networks from entering via WAN \
 *you should now have internet*
 
-# For AD01 Machine - 
+### For AD01 Machine - 
 Make computer name ad01-jeffrey same way that you did it with wks01 and change the Ip addresses to designated ip address with the default gateway and DNS addresses be the same as your LAN address 
