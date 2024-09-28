@@ -1,6 +1,6 @@
 ## First do all of the Cabling and set Network Configuration for FW01
 Make two network adapters for FW01 machine with network adapter 1 be the WAN and network adapter 2 be the LAN \
-For all of your other machines change the network adapter to LAN rather than WAN \
+For all of your other machines change the network adapter to LAN rather than WAN 
 
 Look at the Mac addresses you have assigned for you network adapters and go into assign interfaces \
 Make sure em0 is linked to WAN Mac address and em1 is linked to LAN Mac address 
@@ -10,11 +10,11 @@ Make sure em0 is linked to WAN Mac address and em1 is linked to LAN Mac address
 # For FW01 Machine
 Go into set interface IP address \
 Select WAN first \
-Put in given IP address, Subnet mask, and upstream Gateway \
+Put in given IP address, Subnet mask, and upstream Gateway 
 
 Go into set interface IP address again \
 Select LAN now \
-Put in your LAN network address and Subnet address (For LAN you don't need an Upstream gateway) \
+Put in your LAN network address and Subnet address (For LAN you don't need an Upstream gateway) 
 
 FW01 Should be nicely configured 
 
@@ -22,15 +22,15 @@ FW01 Should be nicely configured
 
 Set hostname and Computer name for PC \
 *Changing Computer Name - * \
-File Explorer/Right Click on this PC/Click Properties/Change Settings/Click Change next to rename computer/Change to wks01-jeffrey \
+File Explorer/Right Click on this PC/Click Properties/Change Settings/Click Change next to rename computer/Change to wks01-jeffrey 
 
 *Add a new administrator account -* \
-Go into lusrmgr.msc\
+Go into lusrmgr.msc \
 Add user wks01-jeffrey-loc (This is a local admin account) \
-Add user to administrators Group \
+Add user to administrators Group 
 
 Restart your computer and log into this account and you should now be in the right account with the correct hostname \
-Set IP address of WKS01 Machine to the given addresses \
+Set IP address of WKS01 Machine to the given addresses 
 
 Go Into PfSense \
 Go into a web browser and type in you LAN Address \
