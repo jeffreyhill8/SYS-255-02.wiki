@@ -45,3 +45,10 @@ In System Wizard Configure WAN Interface Uncheck block private networks from ent
 Make computer name ad01-jeffrey same way that you did it with wks01 and change the Ip addresses to designated ip address with the default gateway and DNS addresses be the same as your LAN address 
 
 ### For DHCP Machine 
+*Add a Privileged User* \
+Type _useradd (name of user) -> make password for user -> type usermod -aG wheel (name of user)
+
+*Adding network configuration and hostname* \
+Type _nmtui_ -> Click on ens192 -> Change IPv4 from automatic to manual -> enter show configuration -> Enter IP address, gateway, DNS, and ad DHCP to domain \
+Click on set system hostname -> enter preferred hostname before quitting our of nmtui 
+
