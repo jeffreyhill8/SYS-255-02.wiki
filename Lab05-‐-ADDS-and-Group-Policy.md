@@ -1,3 +1,5 @@
+# [Network Diagram ](https://drive.google.com/file/d/1vNh86uQT0g647FzY72Lgz654iLlQsMWr/view?usp=sharing)
+
 ## First do all of the Cabling and set Network Configuration for FW01
 Make two network adapters for FW01 machine with network adapter 1 be the WAN and network adapter 2 be the LAN \
 For all of your other machines change the network adapter to LAN rather than WAN 
@@ -39,5 +41,7 @@ In System Wizard General Information For hostname put fw1-jeffrey, for domain pu
 In System Wizard Configure WAN Interface Uncheck block private networks from entering via WAN \
 *you should now have internet*
 
-### For AD01 Machine - 
+### For AD01 Machine 
 Make computer name ad01-jeffrey same way that you did it with wks01 and change the Ip addresses to designated ip address with the default gateway and DNS addresses be the same as your LAN address 
+
+### For DHCP Machine 
