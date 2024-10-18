@@ -22,7 +22,9 @@ There ended up being two main problems that I came across throughout the duratio
 9. If you wanted to create your own index.html welcome message you can go into the right directory using cd /var/www/html/ and then run the command nano index.html
 10. Once you are nano'd into index.html you can make whatever welcome message you would like
 11. To verify the changes you have made you can run the command systemctl restart httpd
+
 ###How to install PHP - 
+
 12. Run the command yum install php php-mysqlnd -y 
 13 go into the html directory with cd /var/www/html/ and then nano into index.php
 14. While nano'd in you can make whatever code you want outputted 
