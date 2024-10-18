@@ -28,10 +28,4 @@ There ended up being two main problems that I came across throughout the duratio
 14. While nano'd in you can make whatever code you want outputted 
 15. When done writing code just run the command systemctl restart httpd and you should now be able to access you php index 
 
-## How to Domain Join -
-1. Make sure everything is updated with apt update and apt upgrade 
-2. Run the command apt install realmd samba samba-common-bin sssd adcli
-3. Run the command realm discover jeffrey.local to make sure you can see the domain 
-4. If you can see the command you can run the command realm join jeffrey.local -U Administrator
-5. Put in the Admin Password and once done run the command realm list to make sure everything worked correctly
-6. If everything is good you should be fine to log off the machine 
+
