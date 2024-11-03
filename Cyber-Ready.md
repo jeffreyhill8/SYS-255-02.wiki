@@ -17,10 +17,24 @@ I feel as if these questions did a great job at explaining some possible routes 
 # Panel 2 - 
 ## Artificial Intelligence: Does it change society's perception of Reality?
 ### Presented by Shaffick Mohammed
+Panel 2 is rather different then the other three panels, for the most part every panel showed in this conference was used more to outline the overall workforce inside of the cyber profession, instead of that panel 2 seemed to be more content based where it focused on AI being taught by a professor from another school. 
+
+This panel covered many things - 
+* What exactly AI is 
+* Commonly made mistakes regarding AI 
+* History of AI 
+* Specific cases of where AI caused many problems 
+* Information on topics such as Deepfakes and Virtual Kidnapping 
+* How AI impacts your life
+
+Throughout this panel there was tons of different information on AI but what ended up being the main takeaway of the lecture as a whole was really just to use AI as a tool not a solution. AI is a great thing to use in many different circumstances but you just have to keep in mind that AI makes a lot of mistakes and that you truly have to take any information given to you by AI with a grain assault 
 
 # Panel 3 - 
 ## Leahy Center Panel 
 ### Presented by Ileigh Aube | Mark Headley | Laila Martinez | Samuel Richardson 
+This Panel showed off high regarded workers at the Leahy center where they talked about all the possibilities Leahy really gives you and why students should really think about starting an internship inside of the Leahy Center
+
+They were asked many questions such as what some of the harder projects they've had to work on at the Leahy Center and why they think Leahy Center looks so good for college students to do but in all I feel like I learned the least from this panel just due to the fact that I have already worked at the Leahy Center for my entire time at Champlain so most of the information that was stated I had already heard at one point in time. This being said I did find it cool to here the stand point from students all from different teams and how there thought process on the Leahy Center were different from one another. 
 
 # Panel 4 - 
 ## Shhh . . . That Policy is Classified 
