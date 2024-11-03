@@ -4,13 +4,13 @@ The cyber ready conference was a cyber security conference that allowed numerous
 # Panel 1 - 
 ## DFIR Careers Challenges and Change 
 ### Presented by Alex Cartwright | Austin Grupposo | John Long | Alexander Marvi
-This Panel talked with Champlain Alumni about exactly how the workforce out of college is and for any recommendations they have for current student at Champlain, some students that ended up being asked to them include - \
+This Panel talked with Champlain Alumni about exactly how the workforce out of college is and for any recommendations they have for current student at Champlain, some students that ended up being asked to them include - 
 
 Where do you work and what do you do there? \
 How did you get the job you are currently in? \
 What helped you get to the place you are now? \
 What are some of the most challenging projects that you have worked on inside of the workforce? \
-If you could give one sentence of advice to current students what would it be? \
+If you could give one sentence of advice to current students what would it be? 
 
 I feel as if these questions did a great job at explaining some possible routes that a cyber security student can take after finishing up college and I found it to be incredibly cool to hear the different recommendations that these alumni had on how to get the most out of your college life. 
 
