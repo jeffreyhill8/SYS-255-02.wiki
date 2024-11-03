@@ -41,21 +41,22 @@ They were asked many questions such as what some of the harder projects they've 
 ### Presented by Noah Beckman 
 Panel 4 ended up being the last panel that was held at the cyber ready conference and was also probably the most content based out of all the other panels. Instead of talking about his time working for the job he ended up talking about the content of the job itself and being a company such as RTX (Raytheon) There was truly a lot of content to cover. \
 Some of the content that he talked about includes - 
-* What is daapm (Defense Counterintelligence and Security Agency)
+* What is DAAPM (Defense Counterintelligence and Security Agency)
 * Different NIST Control Families 
 * GRC Overlap 
 *EXIM and ITAR 
 *Insider threats and incident response
 *Real Life threats
 
-He also ended up going into many of the toold that he used inside of his job including - 
+He also ended up going into many of the tools that he used inside of his job including - 
 * Spelunk 
 * Nessus
 * Cisco 
-* Custom built bash, python, and powershell scripts
+* Custom built bash, python, and PowerShell scripts
 * more 
 
 It was cool to hear of different things and tools that you might see on the actual workforce so that you can look more into these tools and possibly get a jump on what you might need to learn later on in your career. 
 
-br \ 
+# Conclusion - 
+In the end all four of the different panels I found to be vastly interesting and contained tons of incredibly valuable information, from tips for college to insight on the life in the workforce to even just knowledge about topics in the cyber field there was tons of information covered inside of this conference and I was really happy that I was able to take part in such an event. 
 
